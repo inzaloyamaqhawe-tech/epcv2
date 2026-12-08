@@ -1,10 +1,12 @@
 # Bolide Energy Pro — EPC v2 (comparison build)
 
+**Live sample:** https://inzaloyamaqhawe-tech.github.io/epcv2/ · v1 for comparison: https://inzaloyamaqhawe-tech.github.io/epc/
+
 A second, independent front end for the EPC platform, built to compare against v1.
 It uses the same sample data and the same calculation engine as v1, the same Bolide
 colours, and has light and dark modes. It does **not** change v1: this folder is
-excluded from the v1 git repository (`epc/.git/info/exclude`), so it is never committed
-or pushed with it.
+excluded from the v1 git repository (`epc/.git/info/exclude`) and lives in its own
+repository, so v1 is never touched.
 
 ## Run it
 
